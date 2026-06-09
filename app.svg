@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="100" x2="900" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F8CFF"/>
+      <stop offset="0.52" stop-color="#2F6FEA"/>
+      <stop offset="1" stop-color="#1747B8"/>
+    </linearGradient>
+    <linearGradient id="sheetBack" x1="284" y1="210" x2="652" y2="708" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DDEAFF"/>
+      <stop offset="1" stop-color="#AFC8FA"/>
+    </linearGradient>
+    <linearGradient id="sheetFront" x1="408" y1="298" x2="778" y2="806" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#0A2B76" flood-opacity="0.32"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0D327C" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- App tile -->
+  <rect x="64" y="64" width="896" height="896" rx="216" fill="url(#bg)"/>
+  <path d="M157 309C234 152 387 89 552 96C724 103 860 193 928 325"
+        fill="none" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round" opacity="0.10"/>
+
+  <!-- Back document -->
+  <g filter="url(#softShadow)">
+    <path d="M276 210H563L690 337V690C690 724 663 752 629 752H276C242 752 214 724 214 690V272C214 238 242 210 276 210Z"
+          fill="url(#sheetBack)"/>
+    <path d="M563 210V310C563 326 576 339 592 339H690"
+          fill="#8EB1F4" opacity="0.95"/>
+  </g>
+
+  <!-- Front document -->
+  <g filter="url(#shadow)">
+    <path d="M404 298H691L818 425V778C818 812 791 840 757 840H404C370 840 342 812 342 778V360C342 326 370 298 404 298Z"
+          fill="url(#sheetFront)"/>
+    <path d="M691 298V398C691 414 704 427 720 427H818"
+          fill="#C8D9FA"/>
+  </g>
+
+  <!-- Document content lines -->
+  <g stroke="#5B83D7" stroke-width="32" stroke-linecap="round" opacity="0.92">
+    <path d="M437 501H688"/>
+    <path d="M437 583H720"/>
+    <path d="M437 665H630"/>
+  </g>
+
+  <!-- Copy badge -->
+  <g filter="url(#softShadow)">
+    <circle cx="735" cy="720" r="128" fill="#19C37D"/>
+    <circle cx="735" cy="720" r="105" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="10"/>
+    <!-- duplicate/copy symbol -->
+    <rect x="679" y="664" width="92" height="110" rx="18" fill="none" stroke="#FFFFFF" stroke-width="24"/>
+    <rect x="718" y="626" width="92" height="110" rx="18" fill="none" stroke="#FFFFFF" stroke-width="24"/>
+  </g>
+</svg>
